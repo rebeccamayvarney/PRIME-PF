@@ -112,7 +112,7 @@ var_configs = {
         "delta": {"cmap": "PiYG", "levels": [-1, 1], "cbar_style": "short"},
     },
     "fFireAll": {
-        "abs": {"cmap": "Reds", "levels": [0, 0.02], "cbar_style": "short"},
+        "abs": {"cmap": "Reds_r", "levels": [-0.02, 0], "cbar_style": "short"},
         "delta": {
             "cmap": "bwr",
             "levels": [-0.000000001, 0.000000001],
