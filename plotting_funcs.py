@@ -178,15 +178,22 @@ def process_data(var, scenario, prob, runid, year):
         end_year = "2310"
     elif runid == "es_ssp":
         end_year = "2490"
+    if runid == "es_ssp":
+        runid_filename = "es"
+    else:
+        runid_filename = runid
 
     if var == "rh":
-        var_string = "rh_1"
-    elif var == "cSoil":
-        var_string = "cSoil_1"
+        var_string = var
+    #     var_string = "rh_1"
+    # elif var == "cSoil":
+    #     var_string = "cSoil_1"
     else:
         var_string = var
     filein = (
-        pwdin + scenario + f"/{runid}_{prob}_{scenario}_{var_string}_1850_{end_year}.nc"
+        pwdin
+        + scenario
+        + f"/{runid_filename}_{prob}_{scenario}_{var_string}_1850_{end_year}.nc"
     )
 
     cube = iris.load_cube(filein)
