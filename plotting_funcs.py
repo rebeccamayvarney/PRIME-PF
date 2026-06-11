@@ -186,16 +186,7 @@ def process_data(var, scenario, prob, runid, year):
     else:
         var_string = var
     filein = (
-        pwdin
-        + "/u-bd604_gmtchange_"
-        + runid
-        + "/u-bd604_gmtchange_"
-        + runid
-        + "*"
-        + prob
-        + "*"
-        + scenario
-        + f"*/*_{var_string}*_{end_year}.nc"
+        pwdin + scenario + f"/{runid}_{prob}_{scenario}_{var_string}_1850_{end_year}.nc"
     )
 
     cube = iris.load_cube(filein)
